@@ -60,7 +60,7 @@ Open MATLAB and set the repository root as the current folder. Then run:
 
 The script generates the following result figure:
 
-    ../outputs/M3_DI_trajectory_fit.png
+    outputs/M3_DI_trajectory_fit.png
 
 This figure compares the experimental and reconstructed trajectories for acetate, ethanol, isopropanol, butyrate, acetone, and butanol.
 
@@ -157,7 +157,7 @@ If you use this repository, please cite the associated manuscript:
     Kim J, Cho H, Mok JH, Seo H, Kwon JSI.
     From Observable Fermentation Data to Hidden Cell States:
     A Modeling Study of a Mixotrophic Clostridium Coculture under Perfusion Mode.
-    Manuscript under review, 2026. PLoS Computational Biology.
+    Manuscript under review, 2026.
 
 The citation information will be updated after publication.
 
